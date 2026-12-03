@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hoffman Kalírna — Tepelné zpracování kovů ve Valašském Meziříčí</title>
+  <meta name="description"
+    content="Kalírna ve Valašském Meziříčí. Kalíme, zušlechťujeme, žíháme, cementujeme a děláme zámečnické práce od roku 1991. Ozveme se do 24 hodin.">
+  <meta name="theme-color" content="#0E0E0E">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/scene.js" defer></script>
+</head>
+
+<body>
+  <a class="skip" href="#obsah">Přejít na obsah</a>
+
+  <header class="header">
+    <a class="brand" href="#uvod"><img src="img/logo.svg" width="72" height="72" alt="">Hoffman Kalírna</a>
+    <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="nav" id="menu" aria-label="Hlavní menu">
+      <a href="#sluzby">Služby</a>
+      <a href="#o-nas">O firmě</a>
+      <a href="#postup">Jak to chodí</a>
+      <a href="#faq">Otázky</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="nav-cta" href="#poptavka">Poslat poptávku</a>
+    </nav>
+  </header>
+
+  <main id="obsah">
+    <div class="story">
+      <div class="stage" id="stage">
+        <canvas aria-hidden="true"></canvas>
+        <button type="button">Zastavit animaci</button>
+      </div>
+
+      <section class="hero" id="uvod">
+        <div class="hero-text">
+          <h1>Tepelné zpracování kovů</h1>
+          <p>Kalíme, zušlechťujeme, žíháme a cementujeme. Rodinná dílna se třemi lidmi, kde za každou zakázkou stojí konkrétní kalíř.</p>
+          <div class="actions">
+            <a class="btn" href="#poptavka">Poslat poptávku</a>
+            <a href="tel:+420731614348">+420&nbsp;731&nbsp;614&nbsp;348</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div>
+          <h2>Kalení</h2>
+          <p><strong>Klasické i vakuové.</strong> Zvýšíme tvrdost a odolnost oceli. Pro nástroje, formy, hřídele i strojní díly.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="section" id="sluzby">
+      <div class="cards-head">
+        <h2>Co u nás uděláme</h2>
+        <div class="arrows">
+          <button type="button" aria-label="Předchozí služby" aria-disabled="true"></button>
+          <button type="button" aria-label="Další služby"></button>
+        </div>
+      </div>
+      <div class="cards" id="karty">
+        <a class="tile" href="#poptavka" data-sluzba="Klasické kalení">
+          <img src="img/kaleni.webp" width="1080" height="1080" alt="" loading="lazy">
+          <h3>Klasické kalení</h3>
+          <p>Pro nástroje, formy, hřídele i strojní díly.</p>
+          <span>Poptat</span>
+        </a>
+        <a class="tile" href="#poptavka" data-sluzba="Vakuové kalení">
+          <img src="img/vakuum.webp" width="640" height="640" alt="" loading="lazy">
+          <h3>Vakuové kalení</h3>
+          <p>Ohřev bez přístupu vzduchu, povrch zůstane čistý.</p>
+          <span>Poptat</span>
+        </a>
+        <a class="tile" href="#poptavka" data-sluzba="Zušlechťování">
+          <img src="img/zuslechteni.webp" width="640" height="640" alt="" loading="lazy">
+          <h3>Zušlechťování</h3>
+          <p>Pevnost a houževnatost pro namáhané díly.</p>
+          <span>Poptat</span>
+        </a>
+        <a class="tile" href="#poptavka" data-sluzba="Žíhání">
+          <img src="img/zihani.webp" width="640" height="640" alt="" loading="lazy">
+          <h3>Žíhání</h3>
+          <p>Měkčí materiál bez vnitřního pnutí.</p>
+          <span>Poptat</span>
+        </a>
+        <a class="tile" href="#poptavka" data-sluzba="Cementování">
+          <img src="img/cementovani.webp" width="640" height="640" alt="" loading="lazy">
+          <h3>Cementování</h3>
+          <p>Tvrdý povrch, houževnaté jádro.</p>
+          <span>Poptat</span>
+        </a>
+        <a class="tile" href="#poptavka" data-sluzba="Zámečnictví">
+          <img src="img/zamecnictvi.webp" width="640" height="640" alt="" loading="lazy">
+          <h3>Zámečnictví</h3>
+          <p>Kovovýroba na zakázku, opravy a úpravy strojních dílů.</p>
+          <span>Poptat</span>
+        </a>
+        <a class="tile" href="#poptavka" data-sluzba="Nástrojářství">
+          <img src="img/nastrojarstvi.webp" width="640" height="640" alt="" loading="lazy">
+          <h3>Nástrojářství</h3>
+          <p>Výroba a opravy řezných i tvářecích nástrojů.</p>
+          <span>Poptat</span>
+        </a>
+      </div>
+      <p class="advice">Nevíte, co zvolit? Poradíme i po telefonu, konzultace je zdarma. <a href="#poptavka" data-sluzba="Konzultace">Poradit se</a></p>
+    </section>
+
+    <section class="about" id="o-nas">
+      <div class="about-text">
+        <h2>Řemeslo od roku 1991</h2>
+        <div>
+          <p>Hoffman Kalírna je rodinná dílna v Krásně nad Bečvou. Věnujeme se tepelnému zpracování kovů a děláme zámečnické
+            a nástrojářské práce.</p>
+          <p>Mluvíte přímo s kalířem, ne s call centrem. Když má vaše zakázka lepší řešení, řekneme to rovnou.</p>
+          <p>Vyřídíme stejně rádi jeden kus jako sérii pro strojírnu z okolí.</p>
+        </div>
+      </div>
+      <!-- Ilustrace. Až bude fotka dílny, stačí vyměnit soubor img/ocel.webp a doplnit popis do alt. -->
+      <div class="photo">
+        <img src="img/ocel.webp" width="1800" height="1280" alt="" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section" id="postup">
+      <h2>Jak probíhá zakázka</h2>
+      <ol class="steps">
+        <li>
+          <h3>Pošlete poptávku</h3>
+          <p>Telefonem, mailem nebo formulářem. Klidně i fotka dílu stačí.</p>
+        </li>
+        <li>
+          <h3>Kalkulace</h3>
+          <p>Do 24 hodin pošleme nebo zavoláme cenu a termín. Kalkulace platí, na faktuře vás nic nepřekvapí.</p>
+        </li>
+        <li>
+          <h3>Předání</h3>
+          <p>Dovezete k nám, nebo se domluvíme na vyzvednutí v okolí.</p>
+        </li>
+        <li>
+          <h3>Hotovo</h3>
+          <p>Tepelně zpracujeme přesně podle dohody. V termínu, který platí.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Až budou reference doplněné, stačí smazat slovo hidden. -->
+    <section class="section references" id="reference" hidden>
+      <h2>Pro koho pracujeme</h2>
+      <div class="reference-list">
+        <article class="reference">
+          <h3>[DOPLNIT zákazníka]</h3>
+          <p>[DOPLNIT, co jsme pro něj dělali]</p>
+        </article>
+        <article class="reference">
+          <h3>[DOPLNIT zákazníka]</h3>
+          <p>[DOPLNIT, co jsme pro něj dělali]</p>
+        </article>
+        <article class="reference">
+          <h3>[DOPLNIT zákazníka]</h3>
+          <p>[DOPLNIT, co jsme pro něj dělali]</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section inquiry" id="poptavka">
+      <div class="inquiry-intro">
+        <h2>Pošlete poptávku</h2>
+        <p>Stačí pár vět a fotka dílu. Ozveme se do 24 hodin s kalkulací a termínem. Poptávka je nezávazná.</p>
+        <p>Radši zavoláte?<br><a href="tel:+420731614348"><strong>+420&nbsp;731&nbsp;614&nbsp;348</strong></a><br>Po–Pá 7:00–15:00</p>
+      </div>
+
+      <form class="form" id="poptavkaForm" action="backend/form-handler.php" method="POST" enctype="multipart/form-data">
+        <noscript class="wide">Formulář potřebuje zapnutý JavaScript. Můžete nám také napsat na zhkalirna@seznam.cz.</noscript>
+        <div class="trap" aria-hidden="true">
+          <label for="website">Website</label>
+          <input type="text" name="website" id="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div>
+          <label for="jmeno">Jméno</label>
+          <input type="text" id="jmeno" name="jmeno" required maxlength="100" autocomplete="name">
+        </div>
+        <div>
+          <label for="firma">Firma <span class="hint">(nepovinné)</span></label>
+          <input type="text" id="firma" name="firma" maxlength="100" autocomplete="organization">
+        </div>
+        <div>
+          <label for="telefonPole">Telefon</label>
+          <input type="tel" id="telefonPole" name="telefon" required maxlength="30" autocomplete="tel">
+        </div>
+        <div>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required maxlength="150" autocomplete="email">
+        </div>
+        <div class="wide">
+          <label for="sluzba">Co potřebujete?</label>
+          <select id="sluzba" name="sluzba" required>
+            <option value="">Vyberte</option>
+            <option>Klasické kalení</option>
+            <option>Vakuové kalení</option>
+            <option>Zušlechťování</option>
+            <option>Žíhání</option>
+            <option>Cementování</option>
+            <option value="Zámečnictví">Zámečnické práce</option>
+            <option>Nástrojářství</option>
+            <option value="Konzultace">Nevím přesně, poraďte mi</option>
+            <option>Jiné</option>
+          </select>
+        </div>
+        <div>
+          <label for="material">Materiál <span class="hint">(pokud víte)</span></label>
+          <input type="text" id="material" name="material" maxlength="100">
+        </div>
+        <div>
+          <label for="kusy">Počet kusů <span class="hint">(orientačně)</span></label>
+          <input type="text" id="kusy" name="kusy" maxlength="50">
+        </div>
+        <div class="wide">
+          <label for="popis">Popis zakázky</label>
+          <textarea id="popis" name="popis" required maxlength="5000" placeholder="O jaký díl jde a k čemu se používá"></textarea>
+        </div>
+
+        <div class="wide">
+          <span class="label">Fotky a výkresy <span class="hint">(nepovinné)</span></span>
+          <div class="files">
+            <ul class="file-list" id="fileList"></ul>
+            <!-- HEIC tu záměrně není: iPhone pak fotky sám převede na JPG. -->
+            <input type="file" id="prilohy" name="prilohy[]" multiple aria-describedby="filesHint filesError"
+              accept="image/jpeg,image/png,image/webp,.pdf,.dwg,.dxf,.step,.stp,.doc,.docx">
+            <label for="prilohy">Přidat soubory</label>
+            <span class="hint" id="filesHint">Až 5 souborů, celkem 15 MB</span>
+            <p class="error" id="filesError" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="wide">
+          <label class="consent" for="gdpr">
+            <input type="checkbox" id="gdpr" name="gdpr" value="ano" required>
+            <span>Souhlasím se <a href="ochrana-udaju.html" target="_blank">zpracováním údajů</a> pro vyřízení této poptávky.</span>
+          </label>
+        </div>
+
+        <div class="wide">
+          <button type="submit" class="btn">Odeslat poptávku</button>
+        </div>
+        <p class="status wide" id="formStatus" role="status" tabindex="-1"></p>
+      </form>
+    </section>
+
+    <section class="section faq" id="faq">
+      <h2>Na co se často ptáte</h2>
+      <div>
+        <details>
+          <summary>Berete i jednorázové malé zakázky?</summary>
+          <p>Ano. Stejně rádi vyřídíme jeden díl jako sérii pro strojírnu. Pokud váháte, ozvěte se.</p>
+        </details>
+        <details>
+          <summary>Jak rychle se ozvete?</summary>
+          <p>Obvykle do 24 hodin v pracovní dny. V naléhavých případech rovnou zavolejte.</p>
+        </details>
+        <details>
+          <summary>Kolik to bude stát?</summary>
+          <p>Cena se odvíjí od materiálu, hmotnosti, požadované tvrdosti a počtu kusů. Pevný ceník proto nemáme. Po obdržení
+            poptávky pošleme nezávaznou kalkulaci.</p>
+        </details>
+        <details>
+          <summary>Musím vědět přesný materiál a postup?</summary>
+          <p>Ne. Pokud nevíte, jaké tepelné zpracování pro váš díl zvolit, popište jen, k čemu se používá. Konzultace je
+            zdarma.</p>
+        </details>
+        <details>
+          <summary>Jak probíhá předání?</summary>
+          <p>Nejjednodušší je dovézt díl do dílny v Krásně nad Bečvou. Pokud to nejde, dohodneme se. Někdy lze domluvit
+            vyzvednutí v okolí Valašska.</p>
+        </details>
+        <details>
+          <summary>Vystavujete fakturu na firmu?</summary>
+          <p>Samozřejmě. Jsme registrovaná OSVČ s IČO 42086663, klasická faktura se splatností dle dohody.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact" id="kontakt">
+      <div class="contact-text">
+        <h2>Kde nás najdete</h2>
+        <dl>
+          <dt>Adresa</dt>
+          <dd>Mikoláše Alše 453/8<br>757 01 Valašské Meziříčí, Krásno nad Bečvou</dd>
+          <dt>Telefon</dt>
+          <dd><a href="tel:+420731614348">+420&nbsp;731&nbsp;614&nbsp;348</a></dd>
+          <dt>E-mail</dt>
+          <dd><a href="mailto:zhkalirna@seznam.cz">zhkalirna@seznam.cz</a></dd>
+          <dt>Otevřeno</dt>
+          <dd>Po–Pá 7:00–15:00</dd>
+          <dt>Fakturační údaje</dt>
+          <dd>Zdeněk Hoffman, IČO 42086663</dd>
+        </dl>
+      </div>
+      <div class="map" id="map">
+        <button class="btn" type="button">Zobrazit mapu</button>
+        <p>Mapa se načte z Googlu, který tím získá vaši IP adresu.</p>
+        <a href="https://maps.app.goo.gl/C1jY7cbkSxQfWUke7" target="_blank" rel="noopener">Otevřít v Mapách Google</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <h2>Máte díl ke zpracování?</h2>
+    <div class="actions">
+      <a class="btn" href="#poptavka">Poslat poptávku</a>
+      <a href="tel:+420731614348">+420&nbsp;731&nbsp;614&nbsp;348</a>
+    </div>
+    <strong aria-hidden="true">Hoffman Kalírna</strong>
+    <span>© <span id="year">2026</span> Zdeněk Hoffman, IČO 42086663</span>
+    <a href="ochrana-udaju.html">Zpracování osobních údajů</a>
+  </footer>
+
+  <div class="quick" id="quick">
+    <a href="tel:+420731614348">Zavolat</a>
+    <a href="#poptavka">Poslat poptávku</a>
+  </div>
+</body>
+
+</html>
